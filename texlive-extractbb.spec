@@ -1,5 +1,6 @@
 %global tl_name extractbb
 %global tl_revision 77855
+%global tl_bin_links extractbb:%{_texmfdistdir}/scripts/extractbb/extractbb.lua
 
 Name:		texlive-%{tl_name}
 Epoch:		1
@@ -15,6 +16,8 @@ BuildArch:	noarch
 BuildSystem:	texlive
 Requires:	texlive(extractbb.bin)
 Provides:	texlive(%{tl_name}) = %{tl_revision}
+Provides:	texlive(%{tl_name}.bin) = %{tl_revision}
+Provides:	texlive-%{tl_name}.bin = %{EVRD}
 
 %description
 extractbb is a program that exports the dimensions of an image or PDF
